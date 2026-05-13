@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>豪士面包MBTI测试 - 测测你的豪士面包人格</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <img src="assets/haoshi_logo.png" alt="豪士logo" class="nav-logo">
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+            <ul class="nav-links">
+                <li><a href="#home" onclick="scrollToSection('home')">首页</a></li>
+                <li><a href="#brand" onclick="scrollToSection('brand')">品牌介绍</a></li>
+                <li><a href="#test" onclick="scrollToSection('test')">MBTI测试</a></li>
+                <li><a href="#shop" onclick="scrollToSection('shop')">购买窗口</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 横向滚动容器 -->
+    <div class="horizontal-wrapper">
+        <!-- 首页 -->
+        <section id="home" class="section">
+            <div class="hero">
+                <div class="hero-content">
+                    <img src="assets/haoshi_logo.png" alt="豪士logo" class="hero-logo">
+                    <h1 class="hero-brand">豪士豪士，好吃好吃</h1>
+                    <h2 class="hero-title">快来参与测试<br>解锁专属你的M（面）B（包）TI人格</h2>
+                    <p class="hero-desc">看看你是哪一款治愈系面包吧！</p>
+                    <button class="cta-btn" onclick="scrollToSection('test')">开始测试</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 品牌介绍 -->
+        <section id="brand" class="section">
+            <div class="container">
+                <h2 class="section-title">品牌介绍</h2>
+                <div class="brand-content">
+                    <div class="brand-logo-wrapper">
+                        <img src="assets/haoshi_logo.png" alt="豪士logo" class="brand-logo">
+                    </div>
+                    <div class="brand-text">
+                        <p><strong>豪士(福建)食品有限公司</strong>，始创于1995年，20多年来，始终秉持<strong>"真材实料好面包"</strong>的理念，专注高端烘焙，立志于<strong>"成为全球有影响力的烘焙公司"</strong>。</p>
+                        <p>豪士现拥有郑州、漳州两大国际化生产基地，共计430余亩，综合产能可达70亿。近年来豪士重点构建超级供应链，实现豪士<strong>"高品质、高产能、数字化"</strong>的智能生产模式。</p>
+                        <p>未来，豪士将继续以高质量、健康和丰富的产品为依托，将豪士面包带给全球更多的消费者。</p>
+                    </div>
+                </div>
+                <div class="slogan">豪士豪士，好吃好吃</div>
+            </div>
+        </section>
+
+        <!-- MBTI测试 -->
+        <section id="test" class="section">
+            <div class="container">
+                <h2 class="section-title">M（面）B（包）TI测试</h2>
+                <p class="test-subtitle">测测你的豪士面包人格</p>
+                
+                <!-- 测试问题区 -->
+                <div id="test-area" class="test-area">
+                    <div class="progress-bar">
+                        <div id="progress" class="progress-fill"></div>
+                    </div>
+                    <div id="question-container" class="question-container"></div>
+                </div>
+                
+                <!-- 测试结果区 -->
+                <div id="result-area" class="result-area" style="display:none;">
+                    <h3 id="result-title"></h3>
+                    <div id="result-character" class="result-character"></div>
+                    <p id="result-description" class="result-description"></p>
+                    <div id="result-product" class="result-product"></div>
+                    <div class="result-actions">
+                        <button class="restart-btn" onclick="restartTest()">重新测试</button>
+                        <button class="buy-btn" onclick="window.location.href='https://haoshi.m.taobao.com/'">前往购买</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 购买窗口 -->
+        <section id="shop" class="section">
+            <div class="container">
+                <h2 class="section-title">购买窗口</h2>
+                <p class="shop-subtitle">豪士豪士，好吃好吃</p>
+                <div class="shop-content">
+                    <div class="shop-info">
+                        <h3>欢迎光临豪士淘宝旗舰店</h3>
+                        <p>点击下方按钮前往购买</p>
+                        <button class="shop-link" onclick="window.location.href='https://haoshi.m.taobao.com/'">
+                            <img src="assets/haoshi_logo.png" alt="豪士logo" class="shop-logo">
+                            <span>进入豪士淘宝旗舰店</span>
+                        </button>
+                    </div>
+                    <div class="product-showcase">
+                        <div class="product-item" onclick="window.location.href='https://s.m.taobao.com/search?q=%E8%B1%AA%E5%A3%AB%E8%97%9C%E9%BA%A6%E5%90%90%E5%8F%B8'">
+                            <img src="assets/quinoa_product.jpeg" alt="藜麦吐司">
+                            <p>藜麦吐司</p>
+                            <span class="buy-hint">点击购买</span>
+                        </div>
+                        <div class="product-item" onclick="window.location.href='https://s.m.taobao.com/search?q=%E8%B1%AA%E5%A3%AB%E4%B9%B3%E9%85%B8%E8%8F%8C%E9%9D%A2%E5%8C%85'">
+                            <img src="assets/lactic_product.jpeg" alt="乳酸菌面包">
+                            <p>乳酸菌面包</p>
+                            <span class="buy-hint">点击购买</span>
+                        </div>
+                        <div class="product-item" onclick="window.location.href='https://s.m.taobao.com/search?q=%E8%B1%AA%E5%A3%AB%E8%99%8E%E7%9A%AE%E8%9B%8B%E7%B3%95'">
+                            <img src="assets/tiger_product.jpeg" alt="虎皮蛋糕">
+                            <p>虎皮蛋糕</p>
+                            <span class="buy-hint">点击购买</span>
+                        </div>
+                        <div class="product-item" onclick="window.location.href='https://s.m.taobao.com/search?q=%E8%B1%AA%E5%A3%AB%E5%92%B8%E8%9B%8B%E9%BB%84%E8%82%89%E6%9D%BE%E9%9D%A2%E5%8C%85'">
+                            <img src="assets/salted_egg_product.jpeg" alt="咸蛋黄肉松面包">
+                            <p>咸蛋黄肉松面包</p>
+                            <span class="buy-hint">点击购买</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <img src="assets/haoshi_logo.png" alt="豪士logo" class="footer-logo">
+            <p class="footer-slogan">豪士豪士，好吃好吃</p>
+            <p class="footer-copyright">© 豪士(福建)食品有限公司 版权所有</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
